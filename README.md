@@ -96,12 +96,11 @@ Open `problems.ipynb` and run the cells from top to bottom. Each problem loads i
 
 Each problem in the notebook includes its own methodology, discussion, and references.
 
-
 ## About the Course
 
-- **Course:** [Applied Statistics]
-- **Instructor:** [Dr. Ian McLoughlin]
-- **Semester:** [Winter 26/27]
+- **Course:** Applied Statistics
+- **Instructor:** Dr. Ian McLoughlin
+- **Semester:** Winter 26/27
 
 
 
