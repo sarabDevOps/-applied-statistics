@@ -13,8 +13,8 @@ The dataset has 150 flowers (50 each of *Iris setosa*, *Iris versicolor*, and *I
 |:-:|-------|---------|
 | 1 | Descriptive statistics and normality | Mean, SD, histograms, Q-Q plots, Shapiro-Wilk test |
 | 2 | Correlation | Pearson correlation, scatter plots |
-| 3 | Comparing species | Six Welch's t-tests |
-| 4 | Comparing species | One-way ANOVA |
+| 3 | Hypothesis testing | Six Welch's t-tests |
+| 4 | Analysis of variance | One-way ANOVA |
 
 ## Key Findings
 
@@ -30,7 +30,7 @@ The dataset has 150 flowers (50 each of *Iris setosa*, *Iris versicolor*, and *I
 - All six Welch's t-tests were significant (p < 0.001), so every species pair differs in both petal length and petal width.
 - Average petal size increases from setosa to versicolor to virginica.
 
-### Problem 4: Comparing Species Using ANOVA
+### Problem 4: Testing Differences Across Species with ANOVA
 - Petal length: F(2, 147) = 1180.161, p ≈ 2.86 × 10⁻⁹¹.
 - Petal width: F(2, 147) = 960.007, p ≈ 4.17 × 10⁻⁸⁵.
 - At least one species mean differs for each measurement. The Problem 3 results show which pairs differ.
@@ -42,7 +42,7 @@ The dataset has 150 flowers (50 each of *Iris setosa*, *Iris versicolor*, and *I
 ```
 applied-statistics/
 ├── problems.ipynb   # Problem notebooks
-├── AGENTS.md        # Instructions for AI coding tools
+├── AGENTS.md        
 ├── README.md
 ├── LICENSE          # MIT License
 └── .gitignore
@@ -85,6 +85,8 @@ applied-statistics/
 ## Usage
 
 Open `problems.ipynb` and run the cells from top to bottom. Each problem loads its own data, so the problems can be run independently. The notebook looks for `iris.csv` in the same folder first. If yours is stored elsewhere, change the `DATA_PATH` variable in the data-loading cell.
+
+Each problem in the notebook includes its own methodology, discussion, and references.
 
 ## Author
 
