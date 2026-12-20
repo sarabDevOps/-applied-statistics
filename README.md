@@ -7,6 +7,8 @@ A set of four applied statistics problems on Fisher's Iris dataset, solved in Py
 The dataset has 150 flowers (50 each of *Iris setosa*, *Iris versicolor*, and *Iris virginica*). The analysis focuses on **petal length** and **petal width**, in centimeters.
 
 
+
+
 ## Problems Covered
 
 | # | Topic | Methods |
@@ -37,6 +39,7 @@ The dataset has 150 flowers (50 each of *Iris setosa*, *Iris versicolor*, and *I
 
 
 
+
 ## Repository Structure
 
 ```
@@ -48,6 +51,8 @@ applied-statistics/
 └── .gitignore
 ```
 
+
+
 ## Built With
 
 - Python 3
@@ -57,7 +62,10 @@ applied-statistics/
 - Matplotlib
 - SciPy
 
+
 ## Getting Started
+
+You'll need Python, Jupyter, and the Iris dataset. The steps below walk through the setup.
 
 ### Prerequisites
 
